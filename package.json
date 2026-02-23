@@ -1,0 +1,9 @@
+{
+  "name": "translink-cli-scripts",
+  "version": "0.1.0",
+  "private": false,
+  "type": "commonjs",
+  "dependencies": {
+    "gtfs-realtime-bindings": "^1.1.1"
+  }
+}
